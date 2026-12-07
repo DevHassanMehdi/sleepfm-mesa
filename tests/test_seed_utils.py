@@ -115,6 +115,81 @@ def test_get_git_commit_falls_back_on_non_git_dir(tmp_path):
     assert su.get_git_commit(str(tmp_path)) == "unknown"
 
 
+# -- require_cuda: fail fast instead of silently falling back to CPU --------
+
+def test_require_cuda_raises_when_cuda_unavailable(monkeypatch):
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
+    try:
+        su.require_cuda()
+        assert False, "expected RuntimeError"
+    except RuntimeError as e:
+        assert "CUDA is not available" in str(e)
+
+
+def test_require_cuda_passes_when_cuda_available(monkeypatch):
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: True)
+    su.require_cuda()  # must not raise
+
+
+def test_finetune_sleep_staging_has_require_cuda_and_raises_when_unavailable(monkeypatch):
+    import importlib
+    spec = importlib.util.spec_from_file_location(
+        "finetune_sleep_staging_module_cuda_check",
+        os.path.join(REPO_ROOT, "sleepfm", "pipeline", "finetune_sleep_staging.py"),
+    )
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: False)
+    try:
+        mod.require_cuda()
+        assert False, "expected RuntimeError"
+    except RuntimeError as e:
+        assert "CUDA is not available" in str(e)
+
+
+# -- every fine-tuning script actually wires --no_checkpoint_link in --------
+
+def _has_argparse_flag(path, flag):
+    tree = ast.parse(open(os.path.join(REPO_ROOT, path)).read(), filename=path)
+    for node in ast.walk(tree):
+        if (isinstance(node, ast.Call)
+                and isinstance(node.func, ast.Attribute)
+                and node.func.attr == "add_argument"
+                and node.args
+                and isinstance(node.args[0], ast.Constant)
+                and node.args[0].value == flag):
+            return True
+    return False
+
+
+def test_finetune_biot_has_no_checkpoint_link_flag():
+    assert _has_argparse_flag("scripts/finetune_biot.py", "--no_checkpoint_link")
+
+
+def test_finetune_biot_has_timestamp_flag():
+    """Without an explicit --timestamp, new_experiment() auto-stamps at minute
+    granularity -- two array tasks starting in the same minute would collide
+    on the same run_name/checkpoint directory. Needed for the 300-run seed
+    x channel campaign, where many BIOT array tasks start concurrently."""
+    assert _has_argparse_flag("scripts/finetune_biot.py", "--timestamp")
+
+
+def test_finetune_sleep_staging_click_command_has_no_checkpoint_link_flag():
+    path = "sleepfm/pipeline/finetune_sleep_staging.py"
+    tree = ast.parse(open(os.path.join(REPO_ROOT, path)).read(), filename=path)
+    found = False
+    for node in ast.walk(tree):
+        if (isinstance(node, ast.Call)
+                and isinstance(node.func, ast.Attribute)
+                and node.func.attr == "option"
+                and node.args
+                and isinstance(node.args[0], ast.Constant)
+                and node.args[0].value == "--no_checkpoint_link"):
+            found = True
+    assert found
+
+
 # -- every fine-tuning script actually wires --seed in ------------------------
 
 FINETUNE_SCRIPTS_ARGPARSE = [

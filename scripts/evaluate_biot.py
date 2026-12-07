@@ -23,6 +23,7 @@ os.environ.setdefault("HDF5_USE_FILE_LOCKING", "FALSE")
 from biot_dataset import BIOTSleepDataset, MODALITY_CHANNELS, HDF5_DIR, LABELS_DIR
 from finetune_biot import build_model
 from experiment_paths import experiment_from_checkpoint_dir, write_metrics_bundle
+from seed_utils import require_cuda
 # A bare `from utils import ...` here is ambiguous: BIOT has its own
 # unrelated utils.py also on sys.path, and whichever "utils" another
 # import already cached in sys.modules silently wins. Load sleepfm's copy
@@ -89,7 +90,8 @@ def main():
                               "off preserves the original training/eval behavior.")
     args = parser.parse_args()
 
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    require_cuda()
+    device = torch.device("cuda")
 
     exp = experiment_from_checkpoint_dir(args.checkpoint_dir, root=args.root)
     fold_num = int(args.fold_key.replace("fold_", ""))

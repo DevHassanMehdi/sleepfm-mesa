@@ -37,6 +37,19 @@ torch.backends.cuda.enable_mem_efficient_sdp(False)
 torch.backends.cuda.enable_math_sdp(True)
 
 
+def require_cuda():
+    """Fail fast if CUDA is not available, instead of silently falling back
+    to CPU/MPS (e.g. a forgotten `module load` leaving torch.cuda.is_available()
+    False) -- a CPU run of this model is many hours slower per epoch and would
+    burn a job's wall-clock budget without anyone noticing until too late."""
+    if not torch.cuda.is_available():
+        raise RuntimeError(
+            "CUDA is not available (torch.cuda.is_available() is False). "
+            "Refusing to silently fall back to CPU/MPS -- check that the GPU "
+            "module/container was loaded before this script started."
+        )
+
+
 def set_seed(seed):
     random.seed(seed)
     np.random.seed(seed)
@@ -150,7 +163,12 @@ def masked_cross_entropy_loss(outputs, y_data, mask, device):
                    "Default (omitted) preserves existing behavior exactly: no "
                    "seeding call is made, regardless of the config's own "
                    "(otherwise unused) 'seed' field.")
-def finetune_sleep_staging(config_path, channel_groups_path, checkpoint_path, split_path, hdf5_dir, train_split, fold, pretrain_approach, split_id, timestamp, patience, root, split_tmp_dir, allow_missing_subjects, seed):
+@click.option("--no_checkpoint_link", is_flag=True, default=False,
+              help="Never write into this run's own checkpoint-folder config.json "
+                   "from link_checkpoint_and_results (only the results-side "
+                   "config.json is written). Default False preserves existing "
+                   "behavior exactly.")
+def finetune_sleep_staging(config_path, channel_groups_path, checkpoint_path, split_path, hdf5_dir, train_split, fold, pretrain_approach, split_id, timestamp, patience, root, split_tmp_dir, allow_missing_subjects, seed, no_checkpoint_link):
     # Load configuration
     config = load_config(config_path)
     channel_groups = load_config(channel_groups_path)
@@ -297,7 +315,8 @@ def finetune_sleep_staging(config_path, channel_groups_path, checkpoint_path, sp
 
     try:
       # Set device
-      device = torch.device("cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu")
+      require_cuda()
+      device = torch.device("cuda")
 
       # Initialize model
       model_params = config['model_params']
@@ -458,7 +477,7 @@ def finetune_sleep_staging(config_path, channel_groups_path, checkpoint_path, sp
                 # collision class already found and fixed for
                 # BIOT/LaBraM/SensorLM. fold_dir(fold)/config.json (written
                 # just above) is already the authoritative per-fold copy.
-                link_checkpoint_and_results(exp, fold_num=fold)
+                link_checkpoint_and_results(exp, fold_num=fold, skip_checkpoint_side=no_checkpoint_link)
         else:
             patience_counter += 1
             if patience_counter >= patience:

@@ -9,6 +9,20 @@ import numpy as np
 import torch
 
 
+def require_cuda():
+    """Fail fast if CUDA is not available, instead of silently falling back
+    to CPU (e.g. a forgotten `module load` leaving torch.cuda.is_available()
+    False) -- a CPU run of these models is many hours slower per epoch and
+    would burn a job's wall-clock budget without anyone noticing until too
+    late."""
+    if not torch.cuda.is_available():
+        raise RuntimeError(
+            "CUDA is not available (torch.cuda.is_available() is False). "
+            "Refusing to silently fall back to CPU -- check that the GPU "
+            "module/container was loaded before this script started."
+        )
+
+
 def set_seed(seed):
     random.seed(seed)
     np.random.seed(seed)

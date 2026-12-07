@@ -40,7 +40,7 @@ from run_tracking import init_run
 
 from biot_dataset import BIOTSleepDataset, MODALITY_CHANNELS, HDF5_DIR
 from model.biot import BIOTClassifier
-from seed_utils import set_seed, seed_worker, get_git_commit, RANDOMNESS_SOURCES
+from seed_utils import set_seed, seed_worker, get_git_commit, require_cuda, RANDOMNESS_SOURCES
 
 SPLIT_PATH = os.path.join(REPO_ROOT, "sleepfm/configs/dataset_split_fromscratch_staging.json")
 PRETRAINED_PATH = "/scratch/project_2019517/BIOT/pretrained-models/EEG-SHHS+PREST-18-channels.ckpt"
@@ -162,9 +162,22 @@ def main():
                               "Default (omitted) preserves existing behavior exactly: no "
                               "seeding call is made (this script has no config-file seed "
                               "field to begin with).")
+    parser.add_argument("--no_checkpoint_link", action="store_true", default=False,
+                         help="Never write into this run's own checkpoint-folder "
+                              "config.json from link_checkpoint_and_results (only the "
+                              "results-side config.json is written). Default False "
+                              "preserves existing behavior exactly.")
+    parser.add_argument("--timestamp", type=str, default=None,
+                         help="Explicit run_name timestamp (passed straight to "
+                              "new_experiment). Default (omitted) preserves existing "
+                              "behavior exactly: auto-stamped at minute granularity, "
+                              "which can collide between two array tasks that start in "
+                              "the same minute. Pass a unique value (e.g. including the "
+                              "SLURM array task id) for concurrently-submitted runs.")
     args = parser.parse_args()
 
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    require_cuda()
+    device = torch.device("cuda")
 
     git_commit = get_git_commit(REPO_ROOT)
     config_dict = {**vars(args), "git_commit": git_commit}
@@ -183,7 +196,7 @@ def main():
     else:
         exp = new_experiment(model="biot", modality=args.modality,
                               pretrain_method="finetuned", split_id=args.split_id,
-                              root=args.root)
+                              timestamp=args.timestamp, root=args.root)
     out_dir = str(exp.fold_dir(fold_num))
     os.makedirs(out_dir, exist_ok=True)
     print(f">>> OUTPUT PATH: {out_dir}", flush=True)
@@ -267,7 +280,7 @@ def main():
                 torch.save(model.state_dict(), os.path.join(out_dir, "best.pth"))
                 with open(os.path.join(out_dir, "config.json"), "w") as f:
                     json.dump(config_dict, f, indent=2)
-                link_checkpoint_and_results(exp, fold_num)
+                link_checkpoint_and_results(exp, fold_num, skip_checkpoint_side=args.no_checkpoint_link)
                 tracker.mark_best(epoch + 1, val_f1, per_class_f1=val_per_class_f1)
                 marker = " *"
             else:

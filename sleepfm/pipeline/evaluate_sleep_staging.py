@@ -71,7 +71,13 @@ def evaluate_sleep_staging(config_path, channel_groups_path, output_path, split,
     logger.info("Loaded configuration file")
 
     # Set device
-    device = torch.device("cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu")
+    if not torch.cuda.is_available():
+        raise RuntimeError(
+            "CUDA is not available (torch.cuda.is_available() is False). "
+            "Refusing to silently fall back to CPU/MPS -- check that the GPU "
+            "module/container was loaded before this script started."
+        )
+    device = torch.device("cuda")
     logger.info(f"Using device: {device}")
 
     model_params = config['model_params']
