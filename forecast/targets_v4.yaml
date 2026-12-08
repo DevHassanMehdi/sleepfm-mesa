@@ -1,0 +1,48 @@
+# Target config for the sleep-forecasting project, v4.
+#
+# Same event settings and stage-array construction as v3 (by time, see
+# forecast/build_targets_v3.py). The only change in v4 is the bout
+# CENSORING logic (forecast/build_targets_v4.py): a bout immediately
+# followed or preceded by an Unscored (-1) epoch now gets
+# duration_censored=1/remaining_censored=1 (followed) or onset_censored=1
+# + duration_censored=1 (preceded), instead of being scored as if its end
+# or start were positively observed. This fixes a censoring bug in v3 --
+# see build_targets_v4.py's module docstring.
+#
+# Stage code mapping (Gate 1, decided 2026-12-07 -- StageNumber is
+# authoritative over StageName):
+#
+#   MESA (/scratch/project_2019517/sleepfm-data/mesa/labels/, 2056 files):
+#     0 = Wake
+#     1 = N1    (raw StageName "Stage 1 sleep")
+#     2 = N2    (raw StageName "Stage 2 sleep")
+#     3 = N3    (raw StageName "Stage 3 sleep", 149577 rows,
+#                AND raw StageName "Stage 4 sleep", 210 rows --
+#                R&K Stage 3 and Stage 4, which AASM merges into N3)
+#     4 = REM   (raw StageName "REM sleep")
+#     No unscored/unknown code present in any MESA file by StageNumber --
+#     but the time-indexed builder can still produce -1 (Unscored) for an
+#     epoch with no label row at all (a gap, or a causal-EEG trailing
+#     epoch past the last labeled row).
+#
+#   Moody (/scratch/project_2019517/moody2026_pilot/labels_included/,
+#   1135 files) -- passes Gate 1 as-is, one name per code:
+#     -1 = Unscored
+#      0 = Wake
+#      1 = N1
+#      2 = N2
+#      3 = N3
+#      4 = REM
+#
+# See forecast/build_targets.py's MESA_STAGE_CODE_MAP / MOODY_STAGE_CODE_MAP
+# for the code that applies this mapping, and manifest.json (written per
+# run) for the same facts recorded alongside each output.
+
+epoch_seconds: 30
+
+events:
+  stable: {stages: [N2, N3], min_bout_epochs: 6}
+  deep:   {stages: [N3],     min_bout_epochs: 3}
+  rem:    {stages: [REM],    min_bout_epochs: 2}
+  light:  {stages: [N1],     min_bout_epochs: 2}
+  wake:   {stages: [Wake],   min_bout_epochs: 2}
