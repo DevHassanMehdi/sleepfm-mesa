@@ -1,0 +1,31 @@
+claim,setup,model,reference,drop_Wake,drop_N1,drop_N2,drop_N3,drop_REM,drop_macro_f1,stage_rank_by_drop,n1_rem_top2,wake_n2_bottom2,best_Wake,margin_Wake,best_N1,margin_N1,best_N2,margin_N2,best_N3,margin_N3,best_REM,margin_REM,claim_ii_holds,best,worst,gap,gap_le_0011
+i,"single-seed runs, per-stage F1, reference = 3ch run with same patience as singles (SleepFM p10, BIOT p20)",SleepFM From-Scratch,3ch_p10,0.024068,0.089604,0.028036,0.025768,0.058443,0.045184,N1 > REM > N2 > N3 > Wake,True,False,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage F1, reference = 3ch run with same patience as singles (SleepFM p10, BIOT p20)",SleepFM Next-Token,3ch_p10,0.018997,0.050125,0.029999,0.031519,0.051612,0.036450,REM > N1 > N3 > N2 > Wake,True,True,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage F1, reference = 3ch run with same patience as singles (SleepFM p10, BIOT p20)",BIOT,3ch,0.032146,0.054586,0.053450,0.052566,0.101079,0.058765,REM > N1 > N2 > N3 > Wake,True,False,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage recall, same reference",SleepFM From-Scratch,3ch_p10,0.022360,0.095520,0.025612,0.034373,0.036600,0.045184,N1 > REM > N3 > N2 > Wake,True,True,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage recall, same reference",SleepFM Next-Token,3ch_p10,0.015989,0.052978,0.049565,-0.002319,0.011561,0.036450,N1 > N2 > Wake > REM > N3,False,False,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage recall, same reference",BIOT,3ch,0.023566,0.106118,0.068421,0.002345,0.069030,0.058765,N1 > REM > N2 > Wake > N3,True,False,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage F1, reference = 3ch benchmark (SleepFM p50, BIOT p20)",SleepFM From-Scratch,3ch,0.027760,0.128740,0.042634,0.024343,0.074628,0.059621,N1 > REM > N2 > Wake > N3,True,False,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage F1, reference = 3ch benchmark (SleepFM p50, BIOT p20)",SleepFM Next-Token,3ch,0.020903,0.072505,0.031014,0.029161,0.052902,0.041297,N1 > REM > N2 > N3 > Wake,True,False,,,,,,,,,,,,,,,
+i,"single-seed runs, per-stage F1, reference = 3ch benchmark (SleepFM p50, BIOT p20)",BIOT,3ch,0.032146,0.054586,0.053450,0.052566,0.101079,0.058765,REM > N1 > N2 > N3 > Wake,True,False,,,,,,,,,,,,,,,
+i,"campaign, per-stage F1, 5 seeds, singles and 3ch share patience within model",SleepFM From-Scratch,3ch,0.023759,0.057433,0.029769,0.034047,0.046582,0.038318,N1 > REM > N3 > N2 > Wake,True,True,,,,,,,,,,,,,,,
+i,"campaign, per-stage F1, 5 seeds, singles and 3ch share patience within model",SleepFM Next-Token,3ch,0.019168,0.027210,0.025462,0.031489,0.030954,0.026856,N3 > REM > N1 > N2 > Wake,False,True,,,,,,,,,,,,,,,
+i,"campaign, per-stage F1, 5 seeds, singles and 3ch share patience within model",BIOT,3ch,0.035672,0.067524,0.051012,0.043696,0.108788,0.061339,REM > N1 > N2 > N3 > Wake,True,False,,,,,,,,,,,,,,,
+ii,"confusion, per-stage f1",SleepFM From-Scratch,,,,,,,,,,,EEG2,0.004993,EEG2,0.013142,EEG1,0.008006,EEG3,0.016547,EEG1,0.001813,True,,,,
+ii,"confusion, per-stage f1",SleepFM Next-Token,,,,,,,,,,,EEG2,0.005651,EEG2,0.008016,EEG1,0.004453,EEG3,0.014822,EEG3,0.006589,True,,,,
+ii,"confusion, per-stage f1",BIOT,,,,,,,,,,,EEG3,0.003265,EEG2,0.000519,EEG1,0.010593,EEG3,0.015168,EEG1,0.002368,True,,,,
+ii,"confusion, per-stage recall",SleepFM From-Scratch,,,,,,,,,,,EEG3,0.000430,EEG3,0.001815,EEG1,0.025356,EEG2,0.015526,EEG1,0.000542,False,,,,
+ii,"confusion, per-stage recall",SleepFM Next-Token,,,,,,,,,,,EEG3,0.007024,EEG2,0.000254,EEG1,0.004252,EEG3,0.009803,EEG2,0.000783,True,,,,
+ii,"confusion, per-stage recall",BIOT,,,,,,,,,,,EEG3,0.000657,EEG1,0.002941,EEG1,0.007755,EEG3,0.026340,EEG1,0.012057,False,,,,
+ii,"confusion, per-stage precision",SleepFM From-Scratch,,,,,,,,,,,EEG1,0.000505,EEG2,0.014146,EEG3,0.001527,EEG3,0.030637,EEG1,0.001376,False,,,,
+ii,"confusion, per-stage precision",SleepFM Next-Token,,,,,,,,,,,EEG2,0.007478,EEG2,0.034534,EEG1,0.001006,EEG3,0.008829,EEG3,0.016341,True,,,,
+ii,"confusion, per-stage precision",BIOT,,,,,,,,,,,EEG3,0.005836,EEG2,0.022949,EEG1,0.009113,EEG3,0.001440,EEG3,0.005937,True,,,,
+ii,"campaign, per-stage f1",SleepFM From-Scratch,,,,,,,,,,,EEG2,0.003691,EEG2,0.017431,EEG1,0.000137,EEG3,0.020673,EEG1,0.000046,True,,,,
+ii,"campaign, per-stage f1",SleepFM Next-Token,,,,,,,,,,,EEG2,0.001730,EEG2,0.019176,EEG1,0.002957,EEG3,0.020994,EEG3,0.002552,True,,,,
+ii,"campaign, per-stage f1",BIOT,,,,,,,,,,,EEG3,0.002101,EEG2,0.001965,EEG1,0.010134,EEG3,0.022442,EEG1,0.000626,True,,,,
+iii,"confusion, macro F1 mean over folds",SleepFM From-Scratch,,,,,,,,,,,,,,,,,,,,,,EEG3,EEG1,0.005091,True
+iii,"confusion, macro F1 mean over folds",SleepFM Next-Token,,,,,,,,,,,,,,,,,,,,,,EEG1,EEG3,0.005087,True
+iii,"confusion, macro F1 mean over folds",BIOT,,,,,,,,,,,,,,,,,,,,,,EEG3,EEG2,0.011151,False
+iii,"campaign, macro F1 mean over folds and seeds",SleepFM From-Scratch,,,,,,,,,,,,,,,,,,,,,,EEG3,EEG1,0.006082,True
+iii,"campaign, macro F1 mean over folds and seeds",SleepFM Next-Token,,,,,,,,,,,,,,,,,,,,,,EEG3,EEG2,0.005740,True
+iii,"campaign, macro F1 mean over folds and seeds",BIOT,,,,,,,,,,,,,,,,,,,,,,EEG3,EEG2,0.011040,False

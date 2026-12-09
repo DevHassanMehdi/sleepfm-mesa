@@ -1,0 +1,337 @@
+source,model,condition,patience,metric,stage,n_folds,n_seeds,mean,sd_folds,sd_seeds,pooled
+campaign,SleepFM From-Scratch,EEG1,50,accuracy,all,5,5,0.807097,0.004821,0.001505,
+campaign,SleepFM From-Scratch,EEG1,50,f1,N1,5,5,0.400831,0.007039,0.006391,
+campaign,SleepFM From-Scratch,EEG1,50,f1,N2,5,5,0.786293,0.006801,0.002165,
+campaign,SleepFM From-Scratch,EEG1,50,f1,N3,5,5,0.608358,0.006313,0.001881,
+campaign,SleepFM From-Scratch,EEG1,50,f1,REM,5,5,0.795608,0.004922,0.002982,
+campaign,SleepFM From-Scratch,EEG1,50,f1,Wake,5,5,0.920161,0.001824,0.000957,
+campaign,SleepFM From-Scratch,EEG1,50,macro_f1,all,5,5,0.702250,0.003025,0.002079,
+campaign,SleepFM From-Scratch,EEG2,50,accuracy,all,5,5,0.809595,0.005698,0.001147,
+campaign,SleepFM From-Scratch,EEG2,50,f1,N1,5,5,0.419064,0.009397,0.006832,
+campaign,SleepFM From-Scratch,EEG2,50,f1,N2,5,5,0.784462,0.005931,0.001935,
+campaign,SleepFM From-Scratch,EEG2,50,f1,N3,5,5,0.615612,0.012874,0.006358,
+campaign,SleepFM From-Scratch,EEG2,50,f1,REM,5,5,0.780270,0.003805,0.003778,
+campaign,SleepFM From-Scratch,EEG2,50,f1,Wake,5,5,0.925715,0.003781,0.002052,
+campaign,SleepFM From-Scratch,EEG2,50,macro_f1,all,5,5,0.705025,0.005289,0.001873,
+campaign,SleepFM From-Scratch,EEG3,50,accuracy,all,5,5,0.809468,0.002680,0.000740,
+campaign,SleepFM From-Scratch,EEG3,50,f1,N1,5,5,0.401633,0.006524,0.004140,
+campaign,SleepFM From-Scratch,EEG3,50,f1,N2,5,5,0.786156,0.003020,0.001177,
+campaign,SleepFM From-Scratch,EEG3,50,f1,N3,5,5,0.636285,0.007631,0.002109,
+campaign,SleepFM From-Scratch,EEG3,50,f1,REM,5,5,0.795562,0.007338,0.001483,
+campaign,SleepFM From-Scratch,EEG3,50,f1,Wake,5,5,0.922024,0.002649,0.000469,
+campaign,SleepFM From-Scratch,EEG3,50,macro_f1,all,5,5,0.708332,0.003243,0.000870,
+campaign,SleepFM From-Scratch,3ch,50,accuracy,all,5,5,0.838668,0.003843,0.001180,
+campaign,SleepFM From-Scratch,3ch,50,f1,N1,5,5,0.464609,0.006965,0.003558,
+campaign,SleepFM From-Scratch,3ch,50,f1,N2,5,5,0.815406,0.004224,0.002134,
+campaign,SleepFM From-Scratch,3ch,50,f1,N3,5,5,0.654132,0.010675,0.004175,
+campaign,SleepFM From-Scratch,3ch,50,f1,REM,5,5,0.837062,0.002955,0.001863,
+campaign,SleepFM From-Scratch,3ch,50,f1,Wake,5,5,0.946392,0.002776,0.000538,
+campaign,SleepFM From-Scratch,3ch,50,macro_f1,all,5,5,0.743520,0.003612,0.001413,
+campaign,SleepFM Next-Token,EEG1,50,accuracy,all,5,5,0.816110,0.004571,0.000757,
+campaign,SleepFM Next-Token,EEG1,50,f1,N1,5,5,0.409854,0.005489,0.001555,
+campaign,SleepFM Next-Token,EEG1,50,f1,N2,5,5,0.797497,0.006030,0.001755,
+campaign,SleepFM Next-Token,EEG1,50,f1,N3,5,5,0.630517,0.013303,0.002007,
+campaign,SleepFM Next-Token,EEG1,50,f1,REM,5,5,0.799905,0.003986,0.001432,
+campaign,SleepFM Next-Token,EEG1,50,f1,Wake,5,5,0.924706,0.002118,0.000421,
+campaign,SleepFM Next-Token,EEG1,50,macro_f1,all,5,5,0.712496,0.004653,0.000810,
+campaign,SleepFM Next-Token,EEG2,50,accuracy,all,5,5,0.812443,0.005719,0.001992,
+campaign,SleepFM Next-Token,EEG2,50,f1,N1,5,5,0.431942,0.008216,0.001774,
+campaign,SleepFM Next-Token,EEG2,50,f1,N2,5,5,0.786913,0.004883,0.002769,
+campaign,SleepFM Next-Token,EEG2,50,f1,N3,5,5,0.628894,0.014407,0.002060,
+campaign,SleepFM Next-Token,EEG2,50,f1,REM,5,5,0.783093,0.007112,0.006336,
+campaign,SleepFM Next-Token,EEG2,50,f1,Wake,5,5,0.926769,0.004296,0.001087,
+campaign,SleepFM Next-Token,EEG2,50,macro_f1,all,5,5,0.711522,0.007172,0.002379,
+campaign,SleepFM Next-Token,EEG3,50,accuracy,all,5,5,0.816892,0.003564,0.001279,
+campaign,SleepFM Next-Token,EEG3,50,f1,N1,5,5,0.412766,0.008633,0.002738,
+campaign,SleepFM Next-Token,EEG3,50,f1,N2,5,5,0.794539,0.002899,0.002020,
+campaign,SleepFM Next-Token,EEG3,50,f1,N3,5,5,0.651511,0.010224,0.004694,
+campaign,SleepFM Next-Token,EEG3,50,f1,REM,5,5,0.802457,0.008558,0.002615,
+campaign,SleepFM Next-Token,EEG3,50,f1,Wake,5,5,0.925039,0.003395,0.000967,
+campaign,SleepFM Next-Token,EEG3,50,macro_f1,all,5,5,0.717263,0.004200,0.001576,
+campaign,SleepFM Next-Token,3ch,50,accuracy,all,5,5,0.838662,0.004150,0.000744,
+campaign,SleepFM Next-Token,3ch,50,f1,N1,5,5,0.445397,0.009052,0.003134,
+campaign,SleepFM Next-Token,3ch,50,f1,N2,5,5,0.818445,0.004394,0.001549,
+campaign,SleepFM Next-Token,3ch,50,f1,N3,5,5,0.668463,0.013423,0.003698,
+campaign,SleepFM Next-Token,3ch,50,f1,REM,5,5,0.826106,0.004052,0.002743,
+campaign,SleepFM Next-Token,3ch,50,f1,Wake,5,5,0.944673,0.003537,0.000347,
+campaign,SleepFM Next-Token,3ch,50,macro_f1,all,5,5,0.740617,0.004500,0.001148,
+campaign,BIOT,EEG1,20,accuracy,all,5,5,0.779463,0.006602,0.002272,
+campaign,BIOT,EEG1,20,f1,N1,5,5,0.482166,0.007780,0.002886,
+campaign,BIOT,EEG1,20,f1,N2,5,5,0.759868,0.008598,0.004593,
+campaign,BIOT,EEG1,20,f1,N3,5,5,0.618966,0.016984,0.002371,
+campaign,BIOT,EEG1,20,f1,REM,5,5,0.712782,0.009333,0.003645,
+campaign,BIOT,EEG1,20,f1,Wake,5,5,0.906110,0.004485,0.001027,
+campaign,BIOT,EEG1,20,macro_f1,all,5,5,0.695978,0.007371,0.001723,
+campaign,BIOT,EEG2,20,accuracy,all,5,5,0.774814,0.007088,0.002459,
+campaign,BIOT,EEG2,20,f1,N1,5,5,0.484131,0.007058,0.003234,
+campaign,BIOT,EEG2,20,f1,N2,5,5,0.742409,0.010356,0.002293,
+campaign,BIOT,EEG2,20,f1,N3,5,5,0.618665,0.016828,0.002776,
+campaign,BIOT,EEG2,20,f1,REM,5,5,0.679418,0.008556,0.004459,
+campaign,BIOT,EEG2,20,f1,Wake,5,5,0.913627,0.004200,0.001457,
+campaign,BIOT,EEG2,20,macro_f1,all,5,5,0.687650,0.008179,0.001606,
+campaign,BIOT,EEG3,20,accuracy,all,5,5,0.781639,0.006004,0.002209,
+campaign,BIOT,EEG3,20,f1,N1,5,5,0.474424,0.005958,0.003662,
+campaign,BIOT,EEG3,20,f1,N2,5,5,0.749733,0.007373,0.004023,
+campaign,BIOT,EEG3,20,f1,N3,5,5,0.641408,0.016180,0.005165,
+campaign,BIOT,EEG3,20,f1,REM,5,5,0.712156,0.010481,0.004394,
+campaign,BIOT,EEG3,20,f1,Wake,5,5,0.915729,0.005565,0.001566,
+campaign,BIOT,EEG3,20,macro_f1,all,5,5,0.698690,0.007705,0.001763,
+campaign,BIOT,3ch,20,accuracy,all,5,5,0.831365,0.005009,0.000928,
+campaign,BIOT,3ch,20,f1,N1,5,5,0.547764,0.006234,0.001437,
+campaign,BIOT,3ch,20,f1,N2,5,5,0.801682,0.004845,0.003347,
+campaign,BIOT,3ch,20,f1,N3,5,5,0.670043,0.011038,0.005722,
+campaign,BIOT,3ch,20,f1,REM,5,5,0.810240,0.007763,0.001491,
+campaign,BIOT,3ch,20,f1,Wake,5,5,0.947494,0.004844,0.001110,
+campaign,BIOT,3ch,20,macro_f1,all,5,5,0.755445,0.006260,0.001628,
+confusion,SleepFM From-Scratch,EEG1,10,accuracy,all,5,1,0.801000,0.007715,,0.801018
+confusion,SleepFM From-Scratch,EEG1,10,f1,N1,5,1,0.320014,0.042681,,0.320952
+confusion,SleepFM From-Scratch,EEG1,10,f1,N2,5,1,0.782624,0.006724,,0.782623
+confusion,SleepFM From-Scratch,EEG1,10,f1,N3,5,1,0.629058,0.010727,,0.628980
+confusion,SleepFM From-Scratch,EEG1,10,f1,REM,5,1,0.768096,0.015203,,0.767646
+confusion,SleepFM From-Scratch,EEG1,10,f1,Wake,5,1,0.917598,0.004398,,0.917635
+confusion,SleepFM From-Scratch,EEG1,10,kappa,all,5,1,0.712115,0.010258,,0.712130
+confusion,SleepFM From-Scratch,EEG1,10,macro_f1,all,5,1,0.683478,0.013416,,0.683567
+confusion,SleepFM From-Scratch,EEG1,10,precision,N1,5,1,0.503605,0.013493,,0.503588
+confusion,SleepFM From-Scratch,EEG1,10,precision,N2,5,1,0.809248,0.010918,,0.809106
+confusion,SleepFM From-Scratch,EEG1,10,precision,N3,5,1,0.540816,0.027132,,0.539892
+confusion,SleepFM From-Scratch,EEG1,10,precision,REM,5,1,0.668546,0.024320,,0.667487
+confusion,SleepFM From-Scratch,EEG1,10,precision,Wake,5,1,0.914008,0.006588,,0.914016
+confusion,SleepFM From-Scratch,EEG1,10,recall,N1,5,1,0.236437,0.042137,,0.235532
+confusion,SleepFM From-Scratch,EEG1,10,recall,N2,5,1,0.757815,0.009770,,0.757819
+confusion,SleepFM From-Scratch,EEG1,10,recall,N3,5,1,0.753852,0.022108,,0.753280
+confusion,SleepFM From-Scratch,EEG1,10,recall,REM,5,1,0.903179,0.007589,,0.903170
+confusion,SleepFM From-Scratch,EEG1,10,recall,Wake,5,1,0.921238,0.004373,,0.921282
+confusion,SleepFM From-Scratch,EEG2,10,accuracy,all,5,1,0.797776,0.010550,,0.797818
+confusion,SleepFM From-Scratch,EEG2,10,f1,N1,5,1,0.352588,0.020679,,0.353423
+confusion,SleepFM From-Scratch,EEG2,10,f1,N2,5,1,0.769440,0.013081,,0.769548
+confusion,SleepFM From-Scratch,EEG2,10,f1,N3,5,1,0.623074,0.020540,,0.622442
+confusion,SleepFM From-Scratch,EEG2,10,f1,REM,5,1,0.753560,0.015737,,0.753198
+confusion,SleepFM From-Scratch,EEG2,10,f1,Wake,5,1,0.922592,0.005832,,0.922609
+confusion,SleepFM From-Scratch,EEG2,10,kappa,all,5,1,0.708578,0.013380,,0.708588
+confusion,SleepFM From-Scratch,EEG2,10,macro_f1,all,5,1,0.684251,0.011163,,0.684244
+confusion,SleepFM From-Scratch,EEG2,10,precision,N1,5,1,0.517752,0.018648,,0.517122
+confusion,SleepFM From-Scratch,EEG2,10,precision,N2,5,1,0.820580,0.014248,,0.820297
+confusion,SleepFM From-Scratch,EEG2,10,precision,N3,5,1,0.525923,0.041638,,0.522992
+confusion,SleepFM From-Scratch,EEG2,10,precision,REM,5,1,0.648502,0.024571,,0.647567
+confusion,SleepFM From-Scratch,EEG2,10,precision,Wake,5,1,0.913503,0.014206,,0.913269
+confusion,SleepFM From-Scratch,EEG2,10,recall,N1,5,1,0.268037,0.023767,,0.268445
+confusion,SleepFM From-Scratch,EEG2,10,recall,N2,5,1,0.724717,0.022857,,0.724713
+confusion,SleepFM From-Scratch,EEG2,10,recall,N3,5,1,0.769378,0.032059,,0.768596
+confusion,SleepFM From-Scratch,EEG2,10,recall,REM,5,1,0.900127,0.012803,,0.900007
+confusion,SleepFM From-Scratch,EEG2,10,recall,Wake,5,1,0.932066,0.009507,,0.932142
+confusion,SleepFM From-Scratch,EEG3,10,accuracy,all,5,1,0.799374,0.006320,,0.799372
+confusion,SleepFM From-Scratch,EEG3,10,f1,N1,5,1,0.339446,0.034762,,0.340881
+confusion,SleepFM From-Scratch,EEG3,10,f1,N2,5,1,0.774618,0.003576,,0.774613
+confusion,SleepFM From-Scratch,EEG3,10,f1,N3,5,1,0.645604,0.014781,,0.645620
+confusion,SleepFM From-Scratch,EEG3,10,f1,REM,5,1,0.766283,0.021152,,0.765672
+confusion,SleepFM From-Scratch,EEG3,10,f1,Wake,5,1,0.916895,0.004857,,0.916936
+confusion,SleepFM From-Scratch,EEG3,10,kappa,all,5,1,0.709703,0.008851,,0.709692
+confusion,SleepFM From-Scratch,EEG3,10,macro_f1,all,5,1,0.688569,0.013476,,0.688744
+confusion,SleepFM From-Scratch,EEG3,10,precision,N1,5,1,0.461949,0.019135,,0.462644
+confusion,SleepFM From-Scratch,EEG3,10,precision,N2,5,1,0.822108,0.011431,,0.821928
+confusion,SleepFM From-Scratch,EEG3,10,precision,N3,5,1,0.571453,0.024127,,0.571025
+confusion,SleepFM From-Scratch,EEG3,10,precision,REM,5,1,0.667170,0.040894,,0.664915
+confusion,SleepFM From-Scratch,EEG3,10,precision,Wake,5,1,0.901896,0.008774,,0.901931
+confusion,SleepFM From-Scratch,EEG3,10,recall,N1,5,1,0.269852,0.039009,,0.269858
+confusion,SleepFM From-Scratch,EEG3,10,recall,N2,5,1,0.732459,0.007753,,0.732449
+confusion,SleepFM From-Scratch,EEG3,10,recall,N3,5,1,0.743168,0.025116,,0.742632
+confusion,SleepFM From-Scratch,EEG3,10,recall,REM,5,1,0.902636,0.019272,,0.902417
+confusion,SleepFM From-Scratch,EEG3,10,recall,Wake,5,1,0.932497,0.008630,,0.932449
+confusion,SleepFM From-Scratch,3ch_p10,10,accuracy,all,5,1,0.830855,0.009199,,0.830882
+confusion,SleepFM From-Scratch,3ch_p10,10,f1,N1,5,1,0.426953,0.022416,,0.427302
+confusion,SleepFM From-Scratch,3ch_p10,10,f1,N2,5,1,0.803597,0.014297,,0.803874
+confusion,SleepFM From-Scratch,3ch_p10,10,f1,N3,5,1,0.658347,0.014765,,0.658207
+confusion,SleepFM From-Scratch,3ch_p10,10,f1,REM,5,1,0.821089,0.010483,,0.820921
+confusion,SleepFM From-Scratch,3ch_p10,10,f1,Wake,5,1,0.943096,0.004319,,0.943120
+confusion,SleepFM From-Scratch,3ch_p10,10,kappa,all,5,1,0.755999,0.012305,,0.756009
+confusion,SleepFM From-Scratch,3ch_p10,10,macro_f1,all,5,1,0.730617,0.011429,,0.730685
+confusion,SleepFM From-Scratch,3ch_p10,10,precision,N1,5,1,0.539482,0.028935,,0.539198
+confusion,SleepFM From-Scratch,3ch_p10,10,precision,N2,5,1,0.848622,0.011861,,0.848182
+confusion,SleepFM From-Scratch,3ch_p10,10,precision,N3,5,1,0.566759,0.034378,,0.564312
+confusion,SleepFM From-Scratch,3ch_p10,10,precision,REM,5,1,0.730138,0.020295,,0.729495
+confusion,SleepFM From-Scratch,3ch_p10,10,precision,Wake,5,1,0.935426,0.010045,,0.935407
+confusion,SleepFM From-Scratch,3ch_p10,10,recall,N1,5,1,0.353629,0.022577,,0.353867
+confusion,SleepFM From-Scratch,3ch_p10,10,recall,N2,5,1,0.763942,0.031872,,0.763965
+confusion,SleepFM From-Scratch,3ch_p10,10,recall,N3,5,1,0.789839,0.044532,,0.789584
+confusion,SleepFM From-Scratch,3ch_p10,10,recall,REM,5,1,0.938580,0.014686,,0.938546
+confusion,SleepFM From-Scratch,3ch_p10,10,recall,Wake,5,1,0.950961,0.003497,,0.950961
+confusion,SleepFM From-Scratch,3ch,50,accuracy,all,5,1,0.840305,0.006133,,0.840320
+confusion,SleepFM From-Scratch,3ch,50,f1,N1,5,1,0.466089,0.010930,,0.466302
+confusion,SleepFM From-Scratch,3ch,50,f1,N2,5,1,0.818195,0.007446,,0.818227
+confusion,SleepFM From-Scratch,3ch,50,f1,N3,5,1,0.656921,0.014035,,0.656826
+confusion,SleepFM From-Scratch,3ch,50,f1,REM,5,1,0.837274,0.006175,,0.837196
+confusion,SleepFM From-Scratch,3ch,50,f1,Wake,5,1,0.946788,0.003323,,0.946822
+confusion,SleepFM From-Scratch,3ch,50,kappa,all,5,1,0.768800,0.007844,,0.768800
+confusion,SleepFM From-Scratch,3ch,50,macro_f1,all,5,1,0.745054,0.005822,,0.745075
+confusion,SleepFM From-Scratch,3ch,50,precision,N1,5,1,0.539498,0.006009,,0.539463
+confusion,SleepFM From-Scratch,3ch,50,precision,N2,5,1,0.835429,0.007594,,0.835375
+confusion,SleepFM From-Scratch,3ch,50,precision,N3,5,1,0.602667,0.033424,,0.601647
+confusion,SleepFM From-Scratch,3ch,50,precision,REM,5,1,0.768494,0.015545,,0.768087
+confusion,SleepFM From-Scratch,3ch,50,precision,Wake,5,1,0.946889,0.006869,,0.946929
+confusion,SleepFM From-Scratch,3ch,50,recall,N1,5,1,0.410539,0.016874,,0.410616
+confusion,SleepFM From-Scratch,3ch,50,recall,N2,5,1,0.801772,0.013026,,0.801769
+confusion,SleepFM From-Scratch,3ch,50,recall,N3,5,1,0.723697,0.017166,,0.723148
+confusion,SleepFM From-Scratch,3ch,50,recall,REM,5,1,0.920008,0.013456,,0.919971
+confusion,SleepFM From-Scratch,3ch,50,recall,Wake,5,1,0.946722,0.003851,,0.946715
+confusion,SleepFM Next-Token,EEG1,10,accuracy,all,5,1,0.808408,0.006167,,0.808436
+confusion,SleepFM Next-Token,EEG1,10,f1,N1,5,1,0.383134,0.015524,,0.383697
+confusion,SleepFM Next-Token,EEG1,10,f1,N2,5,1,0.790129,0.008833,,0.790222
+confusion,SleepFM Next-Token,EEG1,10,f1,N3,5,1,0.635315,0.013502,,0.635086
+confusion,SleepFM Next-Token,EEG1,10,f1,REM,5,1,0.776886,0.005955,,0.776766
+confusion,SleepFM Next-Token,EEG1,10,f1,Wake,5,1,0.921786,0.003431,,0.921783
+confusion,SleepFM Next-Token,EEG1,10,kappa,all,5,1,0.724392,0.007674,,0.724414
+confusion,SleepFM Next-Token,EEG1,10,macro_f1,all,5,1,0.701450,0.007001,,0.701511
+confusion,SleepFM Next-Token,EEG1,10,precision,N1,5,1,0.539062,0.008281,,0.539118
+confusion,SleepFM Next-Token,EEG1,10,precision,N2,5,1,0.829893,0.005595,,0.829783
+confusion,SleepFM Next-Token,EEG1,10,precision,N3,5,1,0.536344,0.036957,,0.534367
+confusion,SleepFM Next-Token,EEG1,10,precision,REM,5,1,0.670104,0.015357,,0.669564
+confusion,SleepFM Next-Token,EEG1,10,precision,Wake,5,1,0.923044,0.007360,,0.922992
+confusion,SleepFM Next-Token,EEG1,10,recall,N1,5,1,0.297532,0.018801,,0.297835
+confusion,SleepFM Next-Token,EEG1,10,recall,N2,5,1,0.754267,0.019071,,0.754261
+confusion,SleepFM Next-Token,EEG1,10,recall,N3,5,1,0.783707,0.034347,,0.782590
+confusion,SleepFM Next-Token,EEG1,10,recall,REM,5,1,0.924766,0.014828,,0.924840
+confusion,SleepFM Next-Token,EEG1,10,recall,Wake,5,1,0.920571,0.003998,,0.920577
+confusion,SleepFM Next-Token,EEG2,10,accuracy,all,5,1,0.804449,0.008602,,0.804454
+confusion,SleepFM Next-Token,EEG2,10,f1,N1,5,1,0.391150,0.022592,,0.391347
+confusion,SleepFM Next-Token,EEG2,10,f1,N2,5,1,0.778653,0.009281,,0.778705
+confusion,SleepFM Next-Token,EEG2,10,f1,N3,5,1,0.632329,0.021302,,0.632364
+confusion,SleepFM Next-Token,EEG2,10,f1,REM,5,1,0.753358,0.026495,,0.752284
+confusion,SleepFM Next-Token,EEG2,10,f1,Wake,5,1,0.927436,0.003203,,0.927445
+confusion,SleepFM Next-Token,EEG2,10,kappa,all,5,1,0.719652,0.010789,,0.719629
+confusion,SleepFM Next-Token,EEG2,10,macro_f1,all,5,1,0.696586,0.010949,,0.696429
+confusion,SleepFM Next-Token,EEG2,10,precision,N1,5,1,0.573596,0.019673,,0.572865
+confusion,SleepFM Next-Token,EEG2,10,precision,N2,5,1,0.828887,0.013064,,0.828624
+confusion,SleepFM Next-Token,EEG2,10,precision,N3,5,1,0.524309,0.031452,,0.523433
+confusion,SleepFM Next-Token,EEG2,10,precision,REM,5,1,0.636690,0.043336,,0.633675
+confusion,SleepFM Next-Token,EEG2,10,precision,Wake,5,1,0.930522,0.004473,,0.930464
+confusion,SleepFM Next-Token,EEG2,10,recall,N1,5,1,0.297787,0.028119,,0.297182
+confusion,SleepFM Next-Token,EEG2,10,recall,N2,5,1,0.734445,0.016791,,0.734459
+confusion,SleepFM Next-Token,EEG2,10,recall,N3,5,1,0.798447,0.018784,,0.798548
+confusion,SleepFM Next-Token,EEG2,10,recall,REM,5,1,0.925549,0.016338,,0.925518
+confusion,SleepFM Next-Token,EEG2,10,recall,Wake,5,1,0.924438,0.008874,,0.924445
+confusion,SleepFM Next-Token,EEG3,10,accuracy,all,5,1,0.808148,0.006205,,0.808156
+confusion,SleepFM Next-Token,EEG3,10,f1,N1,5,1,0.341244,0.024155,,0.341368
+confusion,SleepFM Next-Token,EEG3,10,f1,N2,5,1,0.785676,0.005928,,0.785655
+confusion,SleepFM Next-Token,EEG3,10,f1,N3,5,1,0.650137,0.021679,,0.649793
+confusion,SleepFM Next-Token,EEG3,10,f1,REM,5,1,0.783475,0.011689,,0.783327
+confusion,SleepFM Next-Token,EEG3,10,f1,Wake,5,1,0.921284,0.004311,,0.921267
+confusion,SleepFM Next-Token,EEG3,10,kappa,all,5,1,0.722605,0.008202,,0.722607
+confusion,SleepFM Next-Token,EEG3,10,macro_f1,all,5,1,0.696363,0.010145,,0.696282
+confusion,SleepFM Next-Token,EEG3,10,precision,N1,5,1,0.535519,0.011977,,0.535319
+confusion,SleepFM Next-Token,EEG3,10,precision,N2,5,1,0.825121,0.014595,,0.824868
+confusion,SleepFM Next-Token,EEG3,10,precision,N3,5,1,0.545173,0.036543,,0.543613
+confusion,SleepFM Next-Token,EEG3,10,precision,REM,5,1,0.686444,0.023868,,0.685734
+confusion,SleepFM Next-Token,EEG3,10,precision,Wake,5,1,0.911377,0.004804,,0.911312
+confusion,SleepFM Next-Token,EEG3,10,recall,N1,5,1,0.251072,0.025786,,0.250580
+confusion,SleepFM Next-Token,EEG3,10,recall,N2,5,1,0.750015,0.008777,,0.750001
+confusion,SleepFM Next-Token,EEG3,10,recall,N3,5,1,0.808251,0.025501,,0.807519
+confusion,SleepFM Next-Token,EEG3,10,recall,REM,5,1,0.913351,0.012294,,0.913310
+confusion,SleepFM Next-Token,EEG3,10,recall,Wake,5,1,0.931462,0.008742,,0.931442
+confusion,SleepFM Next-Token,3ch_p10,10,accuracy,all,5,1,0.835530,0.004935,,0.835534
+confusion,SleepFM Next-Token,3ch_p10,10,f1,N1,5,1,0.421967,0.019426,,0.422321
+confusion,SleepFM Next-Token,3ch_p10,10,f1,N2,5,1,0.814819,0.007308,,0.814844
+confusion,SleepFM Next-Token,3ch_p10,10,f1,N3,5,1,0.670780,0.011665,,0.670626
+confusion,SleepFM Next-Token,3ch_p10,10,f1,REM,5,1,0.822852,0.011707,,0.822795
+confusion,SleepFM Next-Token,3ch_p10,10,f1,Wake,5,1,0.942499,0.004072,,0.942515
+confusion,SleepFM Next-Token,3ch_p10,10,kappa,all,5,1,0.762183,0.006301,,0.762173
+confusion,SleepFM Next-Token,3ch_p10,10,macro_f1,all,5,1,0.734583,0.005901,,0.734620
+confusion,SleepFM Next-Token,3ch_p10,10,precision,N1,5,1,0.571034,0.013277,,0.570895
+confusion,SleepFM Next-Token,3ch_p10,10,precision,N2,5,1,0.834857,0.007782,,0.834812
+confusion,SleepFM Next-Token,3ch_p10,10,precision,N3,5,1,0.581896,0.031357,,0.580537
+confusion,SleepFM Next-Token,3ch_p10,10,precision,REM,5,1,0.736493,0.022858,,0.736051
+confusion,SleepFM Next-Token,3ch_p10,10,precision,Wake,5,1,0.943663,0.006991,,0.943639
+confusion,SleepFM Next-Token,3ch_p10,10,recall,N1,5,1,0.335109,0.022953,,0.335109
+confusion,SleepFM Next-Token,3ch_p10,10,recall,N2,5,1,0.795807,0.011539,,0.795809
+confusion,SleepFM Next-Token,3ch_p10,10,recall,N3,5,1,0.794482,0.027174,,0.793812
+confusion,SleepFM Next-Token,3ch_p10,10,recall,REM,5,1,0.932783,0.009030,,0.932716
+confusion,SleepFM Next-Token,3ch_p10,10,recall,Wake,5,1,0.941479,0.012211,,0.941394
+confusion,SleepFM Next-Token,3ch,50,accuracy,all,5,1,0.837328,0.005330,,0.837332
+confusion,SleepFM Next-Token,3ch,50,f1,N1,5,1,0.444348,0.013533,,0.444703
+confusion,SleepFM Next-Token,3ch,50,f1,N2,5,1,0.815834,0.006901,,0.815851
+confusion,SleepFM Next-Token,3ch,50,f1,N3,5,1,0.668421,0.015021,,0.668546
+confusion,SleepFM Next-Token,3ch,50,f1,REM,5,1,0.824141,0.008421,,0.824101
+confusion,SleepFM Next-Token,3ch,50,f1,Wake,5,1,0.944405,0.004776,,0.944401
+confusion,SleepFM Next-Token,3ch,50,kappa,all,5,1,0.764969,0.007081,,0.764976
+confusion,SleepFM Next-Token,3ch,50,macro_f1,all,5,1,0.739430,0.005703,,0.739520
+confusion,SleepFM Next-Token,3ch,50,precision,N1,5,1,0.565789,0.010067,,0.565517
+confusion,SleepFM Next-Token,3ch,50,precision,N2,5,1,0.837211,0.006853,,0.837196
+confusion,SleepFM Next-Token,3ch,50,precision,N3,5,1,0.588609,0.023886,,0.588385
+confusion,SleepFM Next-Token,3ch,50,precision,REM,5,1,0.736599,0.017931,,0.736266
+confusion,SleepFM Next-Token,3ch,50,precision,Wake,5,1,0.946884,0.008440,,0.946864
+confusion,SleepFM Next-Token,3ch,50,recall,N1,5,1,0.366320,0.020109,,0.366423
+confusion,SleepFM Next-Token,3ch,50,recall,N2,5,1,0.795557,0.009138,,0.795567
+confusion,SleepFM Next-Token,3ch,50,recall,N3,5,1,0.774178,0.016878,,0.773993
+confusion,SleepFM Next-Token,3ch,50,recall,REM,5,1,0.935781,0.010471,,0.935733
+confusion,SleepFM Next-Token,3ch,50,recall,Wake,5,1,0.941970,0.003518,,0.941950
+confusion,BIOT,EEG1,10,accuracy,all,5,1,0.779522,0.006136,,0.779563
+confusion,BIOT,EEG1,10,f1,N1,5,1,0.482372,0.008637,,0.482398
+confusion,BIOT,EEG1,10,f1,N2,5,1,0.756757,0.010838,,0.756892
+confusion,BIOT,EEG1,10,f1,N3,5,1,0.624454,0.015065,,0.624396
+confusion,BIOT,EEG1,10,f1,REM,5,1,0.717537,0.008403,,0.717455
+confusion,BIOT,EEG1,10,f1,Wake,5,1,0.906978,0.005245,,0.906988
+confusion,BIOT,EEG1,10,kappa,all,5,1,0.688071,0.007919,,0.688097
+confusion,BIOT,EEG1,10,macro_f1,all,5,1,0.697620,0.005882,,0.697626
+confusion,BIOT,EEG1,10,precision,N1,5,1,0.392569,0.014072,,0.392402
+confusion,BIOT,EEG1,10,precision,N2,5,1,0.857781,0.007834,,0.857572
+confusion,BIOT,EEG1,10,precision,N3,5,1,0.535663,0.031447,,0.533858
+confusion,BIOT,EEG1,10,precision,REM,5,1,0.682145,0.026129,,0.681001
+confusion,BIOT,EEG1,10,precision,Wake,5,1,0.920785,0.014659,,0.920780
+confusion,BIOT,EEG1,10,recall,N1,5,1,0.626194,0.009073,,0.625959
+confusion,BIOT,EEG1,10,recall,N2,5,1,0.677385,0.021020,,0.677368
+confusion,BIOT,EEG1,10,recall,N3,5,1,0.751979,0.034825,,0.751914
+confusion,BIOT,EEG1,10,recall,REM,5,1,0.758287,0.024562,,0.758032
+confusion,BIOT,EEG1,10,recall,Wake,5,1,0.893784,0.009183,,0.893603
+confusion,BIOT,EEG2,10,accuracy,all,5,1,0.776481,0.012083,,0.776539
+confusion,BIOT,EEG2,10,f1,N1,5,1,0.482891,0.010899,,0.481982
+confusion,BIOT,EEG2,10,f1,N2,5,1,0.743675,0.015304,,0.743887
+confusion,BIOT,EEG2,10,f1,N3,5,1,0.617436,0.020687,,0.616945
+confusion,BIOT,EEG2,10,f1,REM,5,1,0.684503,0.007592,,0.684557
+confusion,BIOT,EEG2,10,f1,Wake,5,1,0.914853,0.003013,,0.914901
+confusion,BIOT,EEG2,10,kappa,all,5,1,0.683099,0.014366,,0.683101
+confusion,BIOT,EEG2,10,macro_f1,all,5,1,0.688671,0.009800,,0.688454
+confusion,BIOT,EEG2,10,precision,N1,5,1,0.415518,0.035145,,0.410513
+confusion,BIOT,EEG2,10,precision,N2,5,1,0.836828,0.007255,,0.836701
+confusion,BIOT,EEG2,10,precision,N3,5,1,0.518004,0.046751,,0.514883
+confusion,BIOT,EEG2,10,precision,REM,5,1,0.645453,0.039645,,0.641800
+confusion,BIOT,EEG2,10,precision,Wake,5,1,0.926570,0.013311,,0.926384
+confusion,BIOT,EEG2,10,recall,N1,5,1,0.582996,0.042930,,0.583583
+confusion,BIOT,EEG2,10,recall,N2,5,1,0.669630,0.026606,,0.669608
+confusion,BIOT,EEG2,10,recall,N3,5,1,0.770507,0.034145,,0.769473
+confusion,BIOT,EEG2,10,recall,REM,5,1,0.734010,0.052936,,0.733418
+confusion,BIOT,EEG2,10,recall,Wake,5,1,0.903702,0.012750,,0.903699
+confusion,BIOT,EEG3,10,accuracy,all,5,1,0.781449,0.007558,,0.781474
+confusion,BIOT,EEG3,10,f1,N1,5,1,0.480039,0.010211,,0.480056
+confusion,BIOT,EEG3,10,f1,N2,5,1,0.746164,0.011008,,0.746276
+confusion,BIOT,EEG3,10,f1,N3,5,1,0.639623,0.023131,,0.638951
+confusion,BIOT,EEG3,10,f1,REM,5,1,0.715169,0.014668,,0.715064
+confusion,BIOT,EEG3,10,f1,Wake,5,1,0.918117,0.004971,,0.918142
+confusion,BIOT,EEG3,10,kappa,all,5,1,0.691093,0.010073,,0.691101
+confusion,BIOT,EEG3,10,macro_f1,all,5,1,0.699822,0.009793,,0.699698
+confusion,BIOT,EEG3,10,precision,N1,5,1,0.390928,0.017176,,0.390521
+confusion,BIOT,EEG3,10,precision,N2,5,1,0.848668,0.010553,,0.848435
+confusion,BIOT,EEG3,10,precision,N3,5,1,0.537103,0.047202,,0.533810
+confusion,BIOT,EEG3,10,precision,REM,5,1,0.688082,0.030854,,0.686660
+confusion,BIOT,EEG3,10,precision,Wake,5,1,0.932406,0.010180,,0.932502
+confusion,BIOT,EEG3,10,recall,N1,5,1,0.623252,0.020064,,0.622860
+confusion,BIOT,EEG3,10,recall,N2,5,1,0.666088,0.019869,,0.666075
+confusion,BIOT,EEG3,10,recall,N3,5,1,0.796847,0.037162,,0.795670
+confusion,BIOT,EEG3,10,recall,REM,5,1,0.746230,0.029344,,0.745921
+confusion,BIOT,EEG3,10,recall,Wake,5,1,0.904360,0.008023,,0.904217
+confusion,BIOT,3ch,20,accuracy,all,5,1,0.827366,0.004751,,0.827375
+confusion,BIOT,3ch,20,f1,N1,5,1,0.536354,0.012511,,0.535815
+confusion,BIOT,3ch,20,f1,N2,5,1,0.802315,0.008080,,0.802371
+confusion,BIOT,3ch,20,f1,N3,5,1,0.679737,0.019674,,0.678926
+confusion,BIOT,3ch,20,f1,REM,5,1,0.806816,0.010881,,0.806816
+confusion,BIOT,3ch,20,f1,Wake,5,1,0.945462,0.004666,,0.945441
+confusion,BIOT,3ch,20,kappa,all,5,1,0.755103,0.006065,,0.755107
+confusion,BIOT,3ch,20,macro_f1,all,5,1,0.754137,0.005282,,0.753874
+confusion,BIOT,3ch,20,precision,N1,5,1,0.430621,0.029923,,0.427978
+confusion,BIOT,3ch,20,precision,N2,5,1,0.877091,0.007043,,0.877004
+confusion,BIOT,3ch,20,precision,N3,5,1,0.609259,0.056279,,0.604236
+confusion,BIOT,3ch,20,precision,REM,5,1,0.799011,0.017488,,0.798539
+confusion,BIOT,3ch,20,precision,Wake,5,1,0.967875,0.010032,,0.967914
+confusion,BIOT,3ch,20,recall,N1,5,1,0.716932,0.044067,,0.716302
+confusion,BIOT,3ch,20,recall,N2,5,1,0.739456,0.014980,,0.739444
+confusion,BIOT,3ch,20,recall,N3,5,1,0.775456,0.037796,,0.774687
+confusion,BIOT,3ch,20,recall,REM,5,1,0.815206,0.018939,,0.815267
+confusion,BIOT,3ch,20,recall,Wake,5,1,0.924181,0.009402,,0.923988

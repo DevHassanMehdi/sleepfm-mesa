@@ -1,0 +1,37 @@
+fact,model,channel,value,patience,run_set,source_tag,note
+single-channel macro F1,SleepFM From-Scratch,EEG1 (Fz-Cz),0.6835,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,SleepFM From-Scratch,EEG2 (Cz-Oz),0.6843,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,SleepFM From-Scratch,EEG3 (C4-M1),0.6886,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,SleepFM Next-Token,EEG1 (Fz-Cz),0.7015,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,SleepFM Next-Token,EEG2 (Cz-Oz),0.6966,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,SleepFM Next-Token,EEG3 (C4-M1),0.6964,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,BIOT,EEG1 (Fz-Cz),0.6976,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,BIOT,EEG2 (Cz-Oz),0.6887,10,single-seed runs (approved),from confusion matrices,
+single-channel macro F1,BIOT,EEG3 (C4-M1),0.6998,10,single-seed runs (approved),from confusion matrices,
+three-channel reference macro F1,SleepFM From-Scratch,3ch_p10,0.7306,10,single-seed runs (approved),from confusion matrices,
+three-channel reference macro F1,SleepFM From-Scratch,3ch,0.7451,50,single-seed runs (approved),from confusion matrices,
+three-channel reference macro F1,SleepFM Next-Token,3ch_p10,0.7346,10,single-seed runs (approved),from confusion matrices,
+three-channel reference macro F1,SleepFM Next-Token,3ch,0.7394,50,single-seed runs (approved),from confusion matrices,
+three-channel reference macro F1,BIOT,3ch,0.7541,20,single-seed runs (approved),from confusion matrices,
+"drop three to one channel, all 9 model x channel pairs",all,all,"between 0.0331 and 0.0655, averaging 0.0468",,single-seed runs (approved),from confusion matrices,"reference = three-channel run with the singles' patience (SleepFM p10, BIOT p20)"
+"drop three to one channel, per model",SleepFM From-Scratch,EEG1/EEG2/EEG3,"between 0.0420 and 0.0471, averaging 0.0452 (0.0471, 0.0464, 0.0420)",,single-seed runs (approved),from confusion matrices,"reference = three-channel run with the singles' patience (SleepFM p10, BIOT p20)"
+"drop three to one channel, per model",SleepFM Next-Token,EEG1/EEG2/EEG3,"between 0.0331 and 0.0382, averaging 0.0364 (0.0331, 0.0380, 0.0382)",,single-seed runs (approved),from confusion matrices,"reference = three-channel run with the singles' patience (SleepFM p10, BIOT p20)"
+"drop three to one channel, per model",BIOT,EEG1/EEG2/EEG3,"between 0.0543 and 0.0655, averaging 0.0588 (0.0565, 0.0655, 0.0543)",,single-seed runs (approved),from confusion matrices,"reference = three-channel run with the singles' patience (SleepFM p10, BIOT p20)"
+"drop three to one channel, all 9 model x channel pairs",all,all,"between 0.0380 and 0.0655, averaging 0.0532",,single-seed runs (approved),from confusion matrices,"reference = three-channel benchmark (SleepFM p50, BIOT p20)"
+"drop three to one channel, per model",SleepFM From-Scratch,EEG1/EEG2/EEG3,"between 0.0565 and 0.0616, averaging 0.0596 (0.0616, 0.0608, 0.0565)",,single-seed runs (approved),from confusion matrices,"reference = three-channel benchmark (SleepFM p50, BIOT p20)"
+"drop three to one channel, per model",SleepFM Next-Token,EEG1/EEG2/EEG3,"between 0.0380 and 0.0431, averaging 0.0413 (0.0380, 0.0428, 0.0431)",,single-seed runs (approved),from confusion matrices,"reference = three-channel benchmark (SleepFM p50, BIOT p20)"
+"drop three to one channel, per model",BIOT,EEG1/EEG2/EEG3,"between 0.0543 and 0.0655, averaging 0.0588 (0.0565, 0.0655, 0.0543)",,single-seed runs (approved),from confusion matrices,"reference = three-channel benchmark (SleepFM p50, BIOT p20)"
+"drop three to one channel, all 9 model x channel pairs",all,all,"between 0.0234 and 0.0678, averaging 0.0422",,"campaign, 5 seeds",from JSON,"campaign, singles and three-channel share patience within model (SleepFM p50, BIOT p20)"
+"drop three to one channel, per model",SleepFM From-Scratch,EEG1/EEG2/EEG3,"between 0.0352 and 0.0413, averaging 0.0383 (0.0413, 0.0385, 0.0352)",,"campaign, 5 seeds",from JSON,"campaign, singles and three-channel share patience within model (SleepFM p50, BIOT p20)"
+"drop three to one channel, per model",SleepFM Next-Token,EEG1/EEG2/EEG3,"between 0.0234 and 0.0291, averaging 0.0269 (0.0281, 0.0291, 0.0234)",,"campaign, 5 seeds",from JSON,"campaign, singles and three-channel share patience within model (SleepFM p50, BIOT p20)"
+"drop three to one channel, per model",BIOT,EEG1/EEG2/EEG3,"between 0.0568 and 0.0678, averaging 0.0613 (0.0595, 0.0678, 0.0568)",,"campaign, 5 seeds",from JSON,"campaign, singles and three-channel share patience within model (SleepFM p50, BIOT p20)"
+best channel per stage (per-stage F1),SleepFM From-Scratch,,Wake EEG2; N1 EEG2; N2 EEG1; N3 EEG3; REM EEG1,,single-seed runs (approved),from confusion matrices,
+best channel per stage (per-stage F1),SleepFM Next-Token,,Wake EEG2; N1 EEG2; N2 EEG1; N3 EEG3; REM EEG3,,single-seed runs (approved),from confusion matrices,
+best channel per stage (per-stage F1),BIOT,,Wake EEG3; N1 EEG2; N2 EEG1; N3 EEG3; REM EEG1,,single-seed runs (approved),from confusion matrices,
+best channel per stage (per-stage F1),SleepFM From-Scratch,,Wake EEG2; N1 EEG2; N2 EEG1; N3 EEG3; REM EEG1,,"campaign, 5 seeds",from JSON,
+best channel per stage (per-stage F1),SleepFM Next-Token,,Wake EEG2; N1 EEG2; N2 EEG1; N3 EEG3; REM EEG3,,"campaign, 5 seeds",from JSON,
+best channel per stage (per-stage F1),BIOT,,Wake EEG3; N1 EEG2; N2 EEG1; N3 EEG3; REM EEG1,,"campaign, 5 seeds",from JSON,
+"FLOPs per night ratio, BIOT / SleepFM encoder+head",BIOT vs SleepFM,1 channel(s),5.6x (5.611),,,from compute profile,
+"FLOPs per night ratio, BIOT / SleepFM encoder+head",BIOT vs SleepFM,3 channel(s),10.5x (10.460),,,from compute profile,
+"seed SD of macro F1 (pooled within-fold), range over 12 model x channel cells",all,all,"0.0024 to 0.0039, mean 0.0032","SleepFM 50, BIOT 20","campaign, 5 seeds",from JSON,
+"seed SD of the 5-fold mean macro F1, range over 12 cells",all,all,"0.0008 to 0.0024, mean 0.0016","SleepFM 50, BIOT 20","campaign, 5 seeds",from JSON,
